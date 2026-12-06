@@ -2,6 +2,16 @@
 
 All notable changes to this repository. Dates are calendar dates in Eastern Time (ET), written as year-month-day.
 
+## [0.1.3] - 2026-12-06
+
+### Fixed
+
+- Put rejected host names in backticks so GitHub does not autolink them.
+- Corrected the link-check wording for those addresses.
+- Spelled out Berkeley Software Distribution (BSD). Added glossary entries for Last-Modified, atom feed, postmortem, and bot check.
+- Reduced repeated wording in the notes. Used US spelling "license" in ordinary text. Kept proper names as written.
+- Replaced the Google sign-in URL in the link-check table with a short note.
+
 ## [0.1.2] - 2026-12-06
 
 ### Fixed
@@ -31,6 +41,7 @@ All notable changes to this repository. Dates are calendar dates in Eastern Time
 - [notes/report-templates.md](notes/report-templates.md): reference notes on public report and documentation templates. The notes include a ranked list of nine sources, rejected sources, gaps, a recommendation, and template principles.
 - [README.md](README.md) and [LICENSE](LICENSE) (MIT).
 
-[0.1.2]: https://github.com/wetzelit/templates/compare/eebf18a8f6269866e6d046dde8113fa782764a25...main
+[0.1.3]: https://github.com/wetzelit/templates/compare/ba1c7119167ad0912c5e5807ad89da82eaf100a4...main
+[0.1.2]: https://github.com/wetzelit/templates/compare/eebf18a8f6269866e6d046dde8113fa782764a25...ba1c7119167ad0912c5e5807ad89da82eaf100a4
 [0.1.1]: https://github.com/wetzelit/templates/compare/fdd4f2e9fe7bd4443f249b7cde192563d717602c...eebf18a8f6269866e6d046dde8113fa782764a25
 [0.1.0]: https://github.com/wetzelit/templates/tree/fdd4f2e9fe7bd4443f249b7cde192563d717602c
