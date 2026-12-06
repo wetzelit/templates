@@ -8,6 +8,10 @@ The first notes record public, openly licensed report and documentation template
 
 Code templates can be added beside these notes as they are written.
 
+## Credit for forked or adapted work
+
+Every fork or adaptation of someone else's work must name the original author, link the source repository or page, record the exact version or commit copied, and keep the original license notice in the fork (a `NOTICE` file or a README credit section). See `CONTRIBUTING.md`.
+
 ## License
 
 MIT. See `LICENSE`.
