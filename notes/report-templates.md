@@ -143,7 +143,7 @@ Results below are from this re-check, using curl with redirects followed. Four a
 | <https://www.atlassian.com/team-playbook> | 200 |  |
 | <https://www.notion.com/templates> | 200 |  |
 | <https://www.notion.com/help/template-gallery-guidelines-and-terms> | 200 |  |
-| <https://create.microsoft.com/en-us/templates> | 200 | redirected to https://m365.cloud.microsoft/create?fromcode=cmm6iw1gxpp&source=create_flow |
+| <https://create.microsoft.com/en-us/templates> | 200 | redirected to `m365.cloud.microsoft/create` |
 | <https://m365.cloud.microsoft/create> | 200 |  |
 | <https://docs.google.com/templates> | 200 | redirected to a Google sign-in page |
 | <https://github.com/dastergon/postmortem-templates> | 200 |  |
