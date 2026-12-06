@@ -140,7 +140,7 @@ Results below are from this re-check, using curl with redirects followed. Four a
 | <https://github.com/evildmp/diataxis-documentation-framework> | 200 |  |
 | <https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> | 200 |  |
 | <https://dir.texas.gov/sites/default/files/2021-08/PM%20Essentials%20Project%20Status%20Report%20Template_ver03%20%282%29.docx> | 200 | bot check (see above) |
-| <https://www.atlassian.com/team-playbook> | 200 |  |
+| <https://www.atlassian.com/team-playbook> | 200 | bot check (see above) |
 | <https://www.notion.com/templates> | 200 |  |
 | <https://www.notion.com/help/template-gallery-guidelines-and-terms> | 200 |  |
 | <https://create.microsoft.com/en-us/templates> | 200 | redirected to `m365.cloud.microsoft/create` |
