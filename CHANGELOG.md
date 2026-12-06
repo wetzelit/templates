@@ -1,16 +1,36 @@
 # Changelog
 
-All notable changes to this repository. Dates are UTC, written as year-month-day.
+All notable changes to this repository. Dates are calendar dates in Eastern Time (ET), written as year-month-day.
+
+## [0.1.2] - 2026-12-06
+
+### Fixed
+
+- Privacy, accuracy, standalone wording, and sentence length in [notes/report-templates.md](notes/report-templates.md), after the first check of this repository.
+- Replaced the short link that redirected to a Google Drive folder with the public Site Reliability Engineering workbook table of contents.
+- Noted that Notion and Google Docs gallery links are public vendor pages.
+- Corrected The Good Docs Project latest main commit time to 7:38 PM ET.
+- Dropped four addresses that did not resolve. Those were a Google Workspace templates 404 and its 404 page. Also dropped were a Project Management Institute permissions page that returned 403, and a handbook host whose Transport Layer Security handshake failed.
+- Noted the Good Docs terms page versus LICENSE wording, and the Texas bot-check behaviour.
+- Spelled out abbreviations on first use, and explained post-run reviews, language models, the close-out section, and the United States ranking preference.
+
+### Changed
+
+- Made README and CHANGELOG file mentions clickable. Added version links for the CHANGELOG headings. Used Eastern Time consistently.
 
 ## [0.1.1] - 2026-12-06
 
 ### Added
 
-- Credit rule for forked or adapted work, in `CONTRIBUTING.md` and `README.md`: name the original author, link the source, record the exact version or commit, and keep the original license notice.
+- Credit rule for forked or adapted work, in [CONTRIBUTING.md](CONTRIBUTING.md) and [README.md](README.md). Name the original author, link the source, and record the exact version or commit. Keep the original license notice.
 
 ## [0.1.0] - 2026-12-06
 
 ### Added
 
-- `notes/report-templates.md`: reference notes on public report and documentation templates, including a ranked list of nine sources, rejected sources, gaps, a recommendation, and template principles. Last checked 6 Dec 2026.
-- `README.md` and `LICENSE` (MIT).
+- [notes/report-templates.md](notes/report-templates.md): reference notes on public report and documentation templates. The notes include a ranked list of nine sources, rejected sources, gaps, a recommendation, and template principles.
+- [README.md](README.md) and [LICENSE](LICENSE) (MIT).
+
+[0.1.2]: https://github.com/wetzelit/templates/compare/eebf18a8f6269866e6d046dde8113fa782764a25...main
+[0.1.1]: https://github.com/wetzelit/templates/compare/fdd4f2e9fe7bd4443f249b7cde192563d717602c...eebf18a8f6269866e6d046dde8113fa782764a25
+[0.1.0]: https://github.com/wetzelit/templates/tree/fdd4f2e9fe7bd4443f249b7cde192563d717602c
